@@ -1,0 +1,26 @@
+data: data
+
+# A gap no bigger than this many reporting units is rounding. A company that reports in thousands has a unit of 1,000.
+rounding_units: 2
+
+# A gap above this share of total assets is looked at first.
+material_share: 0.005
+
+# An opening balance whose total assets changed by more than this looks like a different set of companies, for example after a merger.
+new_entity_share: 0.5
+
+# Lines that normally sit between the main totals. A gap equal to one of these, or to a few of them added up, is a known item.
+# Any other line that happens to match is only a hint for a person to check.
+known_items:
+  cash: "^(EffectOfExchangeRate|EffectOfChangesInForeignExchangeRate|CashProvidedByUsedIn.*DiscontinuedOperations|NetCashProvidedByUsedInDiscontinuedOperations|CashFlowsFromUsedIn.*DiscontinuedOperations|CashCashEquivalents.*DisposalGroup)"
+  funding: "^(TemporaryEquityCarryingAmount|TemporaryEquityValue|TemporaryEquityRedeemable|RedeemableNoncontrollingInterestEquity.*CarryingAmount|MinorityInterest$|CommitmentsAndContingencies$|PreferredStockValueOutstanding$)"
+
+# A country gets its own planet when at least this many companies are based there. The rest share one planet per region.
+planet_companies: 8
+
+# Reports whose data was filed in the wrong unit. Each one was compared with the printed accounts in the same filing.
+# "times" is how many times too large the data is. Every money figure of that report is divided by it.
+wrong_units:
+  0001213900-26-009000:
+    times: 1000
+    why: "The printed balance sheet shows total assets of $69,303,440. The data says $69,303,440,000."
