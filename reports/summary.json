@@ -1,0 +1,2491 @@
+{
+ "companies": 6664,
+ "tally": {
+  "balance": {
+   "pass": 6456,
+   "rounding": 9,
+   "known": 0,
+   "hint": 0,
+   "open": 0,
+   "untested": 199
+  },
+  "funding": {
+   "pass": 4900,
+   "rounding": 35,
+   "known": 583,
+   "hint": 118,
+   "open": 95,
+   "untested": 933
+  },
+  "cash": {
+   "pass": 3821,
+   "rounding": 173,
+   "known": 2192,
+   "hint": 10,
+   "open": 30,
+   "untested": 438
+  },
+  "opening": {
+   "pass": 4880,
+   "rounding": 63,
+   "known": 0,
+   "hint": 0,
+   "open": 73,
+   "untested": 1648
+  }
+ },
+ "luck": {
+  "funding": {
+   "tested": 796,
+   "real_known": 583,
+   "real_hint": 118,
+   "luck_known": 11,
+   "luck_hint": 0
+  },
+  "cash": {
+   "tested": 2232,
+   "real_known": 2192,
+   "real_hint": 10,
+   "luck_known": 400,
+   "luck_hint": 87
+  }
+ },
+ "to_review": 326,
+ "to_review_first": 257,
+ "companies_to_review": 319,
+ "opening_patterns": {
+  "cash": 19,
+  "class": 7,
+  "digit": 6,
+  "entity": 7,
+  "gross": 9,
+  "part": 12,
+  "result": 10,
+  "sign": 3
+ },
+ "wrong_units": [
+  {
+   "cik": 1809616,
+   "name": "UNIVERSE PHARMACEUTICALS INC",
+   "planet": "China",
+   "adsh": "0001213900-26-009000",
+   "times": 1000,
+   "why": "The printed balance sheet shows total assets of $69,303,440. The data says $69,303,440,000."
+  }
+ ],
+ "country_filled_from_city": 609,
+ "country_still_blank": 27,
+ "countries": [
+  {
+   "name": "United States",
+   "codes": [
+    "US"
+   ],
+   "region": "Americas",
+   "companies": 5307,
+   "states": {
+    "balance": {
+     "pass": 5138,
+     "rounding": 7,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 162
+    },
+    "funding": {
+     "pass": 3861,
+     "rounding": 23,
+     "known": 496,
+     "hint": 96,
+     "open": 91,
+     "untested": 740
+    },
+    "cash": {
+     "pass": 3258,
+     "rounding": 135,
+     "known": 1551,
+     "hint": 7,
+     "open": 14,
+     "untested": 342
+    },
+    "opening": {
+     "pass": 4580,
+     "rounding": 55,
+     "known": 0,
+     "hint": 0,
+     "open": 66,
+     "untested": 606
+    }
+   }
+  },
+  {
+   "name": "Canada",
+   "codes": [
+    "CA"
+   ],
+   "region": "Americas",
+   "companies": 240,
+   "states": {
+    "balance": {
+     "pass": 238,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "funding": {
+     "pass": 198,
+     "rounding": 0,
+     "known": 10,
+     "hint": 3,
+     "open": 0,
+     "untested": 29
+    },
+    "cash": {
+     "pass": 92,
+     "rounding": 7,
+     "known": 127,
+     "hint": 0,
+     "open": 1,
+     "untested": 13
+    },
+    "opening": {
+     "pass": 65,
+     "rounding": 2,
+     "known": 0,
+     "hint": 0,
+     "open": 2,
+     "untested": 171
+    }
+   }
+  },
+  {
+   "name": "China",
+   "codes": [
+    "CN"
+   ],
+   "region": "Asia Pacific",
+   "companies": 231,
+   "states": {
+    "balance": {
+     "pass": 227,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "funding": {
+     "pass": 202,
+     "rounding": 0,
+     "known": 22,
+     "hint": 0,
+     "open": 2,
+     "untested": 5
+    },
+    "cash": {
+     "pass": 34,
+     "rounding": 0,
+     "known": 183,
+     "hint": 0,
+     "open": 0,
+     "untested": 14
+    },
+    "opening": {
+     "pass": 23,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 207
+    }
+   }
+  },
+  {
+   "name": "Israel",
+   "codes": [
+    "IL"
+   ],
+   "region": "Middle East and Africa",
+   "companies": 106,
+   "states": {
+    "balance": {
+     "pass": 106,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 67,
+     "rounding": 1,
+     "known": 0,
+     "hint": 1,
+     "open": 0,
+     "untested": 37
+    },
+    "cash": {
+     "pass": 49,
+     "rounding": 5,
+     "known": 48,
+     "hint": 1,
+     "open": 1,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 15,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 1,
+     "untested": 90
+    }
+   }
+  },
+  {
+   "name": "United Kingdom",
+   "codes": [
+    "GB"
+   ],
+   "region": "Europe",
+   "companies": 80,
+   "states": {
+    "balance": {
+     "pass": 65,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 14
+    },
+    "funding": {
+     "pass": 55,
+     "rounding": 0,
+     "known": 5,
+     "hint": 3,
+     "open": 0,
+     "untested": 17
+    },
+    "cash": {
+     "pass": 39,
+     "rounding": 2,
+     "known": 33,
+     "hint": 0,
+     "open": 2,
+     "untested": 4
+    },
+    "opening": {
+     "pass": 22,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 58
+    }
+   }
+  },
+  {
+   "name": "Hong Kong",
+   "codes": [
+    "HK"
+   ],
+   "region": "Asia Pacific",
+   "companies": 77,
+   "states": {
+    "balance": {
+     "pass": 76,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "funding": {
+     "pass": 66,
+     "rounding": 0,
+     "known": 6,
+     "hint": 2,
+     "open": 0,
+     "untested": 3
+    },
+    "cash": {
+     "pass": 34,
+     "rounding": 2,
+     "known": 33,
+     "hint": 0,
+     "open": 0,
+     "untested": 8
+    },
+    "opening": {
+     "pass": 19,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 58
+    }
+   }
+  },
+  {
+   "name": "Singapore",
+   "codes": [
+    "SG"
+   ],
+   "region": "Asia Pacific",
+   "companies": 73,
+   "states": {
+    "balance": {
+     "pass": 69,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "funding": {
+     "pass": 58,
+     "rounding": 0,
+     "known": 7,
+     "hint": 1,
+     "open": 0,
+     "untested": 7
+    },
+    "cash": {
+     "pass": 42,
+     "rounding": 0,
+     "known": 26,
+     "hint": 0,
+     "open": 0,
+     "untested": 5
+    },
+    "opening": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 66
+    }
+   }
+  },
+  {
+   "name": "Cayman Islands",
+   "codes": [
+    "KY"
+   ],
+   "region": "Offshore centres",
+   "companies": 61,
+   "states": {
+    "balance": {
+     "pass": 60,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "funding": {
+     "pass": 23,
+     "rounding": 1,
+     "known": 18,
+     "hint": 8,
+     "open": 0,
+     "untested": 11
+    },
+    "cash": {
+     "pass": 30,
+     "rounding": 0,
+     "known": 15,
+     "hint": 0,
+     "open": 0,
+     "untested": 16
+    },
+    "opening": {
+     "pass": 30,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 1,
+     "untested": 29
+    }
+   }
+  },
+  {
+   "name": "Bermuda",
+   "codes": [
+    "BM"
+   ],
+   "region": "Offshore centres",
+   "companies": 37,
+   "states": {
+    "balance": {
+     "pass": 37,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 30,
+     "rounding": 1,
+     "known": 3,
+     "hint": 0,
+     "open": 0,
+     "untested": 3
+    },
+    "cash": {
+     "pass": 21,
+     "rounding": 1,
+     "known": 12,
+     "hint": 0,
+     "open": 0,
+     "untested": 3
+    },
+    "opening": {
+     "pass": 16,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 1,
+     "untested": 20
+    }
+   }
+  },
+  {
+   "name": "Ireland",
+   "codes": [
+    "IE"
+   ],
+   "region": "Europe",
+   "companies": 32,
+   "states": {
+    "balance": {
+     "pass": 31,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "funding": {
+     "pass": 20,
+     "rounding": 0,
+     "known": 5,
+     "hint": 0,
+     "open": 0,
+     "untested": 7
+    },
+    "cash": {
+     "pass": 11,
+     "rounding": 2,
+     "known": 18,
+     "hint": 0,
+     "open": 1,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 15,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 1,
+     "untested": 15
+    }
+   }
+  },
+  {
+   "name": "Switzerland",
+   "codes": [
+    "CH"
+   ],
+   "region": "Europe",
+   "companies": 30,
+   "states": {
+    "balance": {
+     "pass": 30,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 22,
+     "rounding": 2,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 5
+    },
+    "cash": {
+     "pass": 10,
+     "rounding": 6,
+     "known": 13,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 13,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 17
+    }
+   }
+  },
+  {
+   "name": "Not given",
+   "codes": [
+    null
+   ],
+   "region": "Not given",
+   "companies": 27,
+   "states": {
+    "balance": {
+     "pass": 27,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 0,
+     "hint": 2,
+     "open": 0,
+     "untested": 4
+    },
+    "cash": {
+     "pass": 18,
+     "rounding": 3,
+     "known": 5,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 13,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 14
+    }
+   }
+  },
+  {
+   "name": "Brazil",
+   "codes": [
+    "BR"
+   ],
+   "region": "Americas",
+   "companies": 27,
+   "states": {
+    "balance": {
+     "pass": 26,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "funding": {
+     "pass": 19,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 8
+    },
+    "cash": {
+     "pass": 14,
+     "rounding": 1,
+     "known": 8,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "opening": {
+     "pass": 1,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 26
+    }
+   }
+  },
+  {
+   "name": "Greece",
+   "codes": [
+    "GR"
+   ],
+   "region": "Europe",
+   "companies": 27,
+   "states": {
+    "balance": {
+     "pass": 27,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 6
+    },
+    "cash": {
+     "pass": 23,
+     "rounding": 0,
+     "known": 4,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 2,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 25
+    }
+   }
+  },
+  {
+   "name": "Malaysia",
+   "codes": [
+    "MY"
+   ],
+   "region": "Asia Pacific",
+   "companies": 22,
+   "states": {
+    "balance": {
+     "pass": 22,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 20,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "cash": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 11,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "opening": {
+     "pass": 11,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 11
+    }
+   }
+  },
+  {
+   "name": "Japan",
+   "codes": [
+    "JP"
+   ],
+   "region": "Asia Pacific",
+   "companies": 21,
+   "states": {
+    "balance": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 17,
+     "rounding": 1,
+     "known": 1,
+     "hint": 1,
+     "open": 1,
+     "untested": 0
+    },
+    "cash": {
+     "pass": 3,
+     "rounding": 1,
+     "known": 14,
+     "hint": 1,
+     "open": 0,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 17
+    }
+   }
+  },
+  {
+   "name": "Taiwan",
+   "codes": [
+    "TW"
+   ],
+   "region": "Asia Pacific",
+   "companies": 21,
+   "states": {
+    "balance": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "cash": {
+     "pass": 3,
+     "rounding": 0,
+     "known": 17,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 17
+    }
+   }
+  },
+  {
+   "name": "Netherlands",
+   "codes": [
+    "NL"
+   ],
+   "region": "Europe",
+   "companies": 20,
+   "states": {
+    "balance": {
+     "pass": 19,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 14,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 5
+    },
+    "cash": {
+     "pass": 7,
+     "rounding": 2,
+     "known": 8,
+     "hint": 0,
+     "open": 2,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 1,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 18
+    }
+   }
+  },
+  {
+   "name": "France",
+   "codes": [
+    "FR"
+   ],
+   "region": "Europe",
+   "companies": 17,
+   "states": {
+    "balance": {
+     "pass": 17,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 6,
+     "rounding": 3,
+     "known": 2,
+     "hint": 1,
+     "open": 0,
+     "untested": 5
+    },
+    "cash": {
+     "pass": 7,
+     "rounding": 1,
+     "known": 5,
+     "hint": 0,
+     "open": 2,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 4,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 12
+    }
+   }
+  },
+  {
+   "name": "Luxembourg",
+   "codes": [
+    "LU"
+   ],
+   "region": "Europe",
+   "companies": 16,
+   "states": {
+    "balance": {
+     "pass": 16,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 11,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "cash": {
+     "pass": 11,
+     "rounding": 0,
+     "known": 3,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 1,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 15
+    }
+   }
+  },
+  {
+   "name": "Germany",
+   "codes": [
+    "DE"
+   ],
+   "region": "Europe",
+   "companies": 15,
+   "states": {
+    "balance": {
+     "pass": 15,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 9,
+     "rounding": 2,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    },
+    "cash": {
+     "pass": 7,
+     "rounding": 1,
+     "known": 5,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 11
+    }
+   }
+  },
+  {
+   "name": "Australia",
+   "codes": [
+    "AU"
+   ],
+   "region": "Asia Pacific",
+   "companies": 13,
+   "states": {
+    "balance": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 6
+    },
+    "funding": {
+     "pass": 6,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 6
+    },
+    "cash": {
+     "pass": 10,
+     "rounding": 1,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 5,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 8
+    }
+   }
+  },
+  {
+   "name": "South Korea",
+   "codes": [
+    "KR"
+   ],
+   "region": "Asia Pacific",
+   "companies": 13,
+   "states": {
+    "balance": {
+     "pass": 13,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 12,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "cash": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 8,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 2,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 1,
+     "untested": 10
+    }
+   }
+  },
+  {
+   "name": "Mexico",
+   "codes": [
+    "MX"
+   ],
+   "region": "Americas",
+   "companies": 13,
+   "states": {
+    "balance": {
+     "pass": 13,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 12,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "cash": {
+     "pass": 6,
+     "rounding": 0,
+     "known": 5,
+     "hint": 1,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 0,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 13
+    }
+   }
+  },
+  {
+   "name": "Argentina",
+   "codes": [
+    "AR"
+   ],
+   "region": "Americas",
+   "companies": 11,
+   "states": {
+    "balance": {
+     "pass": 9,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "funding": {
+     "pass": 9,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "cash": {
+     "pass": 6,
+     "rounding": 0,
+     "known": 2,
+     "hint": 0,
+     "open": 3,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 0,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 11
+    }
+   }
+  },
+  {
+   "name": "United Arab Emirates",
+   "codes": [
+    "AE"
+   ],
+   "region": "Middle East and Africa",
+   "companies": 8,
+   "states": {
+    "balance": {
+     "pass": 8,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 6,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "cash": {
+     "pass": 5,
+     "rounding": 0,
+     "known": 2,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 0,
+     "rounding": 1,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 7
+    }
+   }
+  },
+  {
+   "name": "Belgium",
+   "codes": [
+    "BE"
+   ],
+   "region": "Europe",
+   "companies": 8,
+   "states": {
+    "balance": {
+     "pass": 8,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 5,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 3
+    },
+    "cash": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 0,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 8
+    }
+   }
+  },
+  {
+   "name": "Chile",
+   "codes": [
+    "CL"
+   ],
+   "region": "Americas",
+   "companies": 8,
+   "states": {
+    "balance": {
+     "pass": 8,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "cash": {
+     "pass": 3,
+     "rounding": 0,
+     "known": 4,
+     "hint": 0,
+     "open": 1,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 0,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 8
+    }
+   }
+  },
+  {
+   "name": "Sweden",
+   "codes": [
+    "SE"
+   ],
+   "region": "Europe",
+   "companies": 8,
+   "states": {
+    "balance": {
+     "pass": 8,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 5,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 1,
+     "untested": 1
+    },
+    "cash": {
+     "pass": 3,
+     "rounding": 0,
+     "known": 4,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 2,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 6
+    }
+   }
+  },
+  {
+   "name": "Other Europe",
+   "codes": [
+    "ES",
+    "IT",
+    "DK",
+    "CY",
+    "TR",
+    "FI",
+    "KZ",
+    "NO"
+   ],
+   "region": "Europe",
+   "companies": 34,
+   "states": {
+    "balance": {
+     "pass": 33,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "funding": {
+     "pass": 23,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 11
+    },
+    "cash": {
+     "pass": 19,
+     "rounding": 2,
+     "known": 10,
+     "hint": 0,
+     "open": 1,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 3,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 31
+    }
+   }
+  },
+  {
+   "name": "Other Asia Pacific",
+   "codes": [
+    "IN",
+    "ID",
+    "PH",
+    "MO",
+    "NZ",
+    "TH"
+   ],
+   "region": "Asia Pacific",
+   "companies": 14,
+   "states": {
+    "balance": {
+     "pass": 14,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 14,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "cash": {
+     "pass": 10,
+     "rounding": 0,
+     "known": 3,
+     "hint": 0,
+     "open": 0,
+     "untested": 1
+    },
+    "opening": {
+     "pass": 1,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 13
+    }
+   }
+  },
+  {
+   "name": "Other Offshore centres",
+   "codes": [
+    "JE",
+    "MC",
+    "VG",
+    "GG",
+    "GI",
+    "IM"
+   ],
+   "region": "Offshore centres",
+   "companies": 18,
+   "states": {
+    "balance": {
+     "pass": 18,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 15,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 3
+    },
+    "cash": {
+     "pass": 11,
+     "rounding": 1,
+     "known": 4,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "opening": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 14
+    }
+   }
+  },
+  {
+   "name": "Other Americas",
+   "codes": [
+    "PR",
+    "CO",
+    "PE",
+    "UY",
+    "BS",
+    "PA",
+    "CR",
+    "DO"
+   ],
+   "region": "Americas",
+   "companies": 22,
+   "states": {
+    "balance": {
+     "pass": 22,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 21,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "cash": {
+     "pass": 13,
+     "rounding": 0,
+     "known": 7,
+     "hint": 0,
+     "open": 2,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 10,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 12
+    }
+   }
+  },
+  {
+   "name": "Other Middle East and Africa",
+   "codes": [
+    "ZA",
+    "JO",
+    "NG"
+   ],
+   "region": "Middle East and Africa",
+   "companies": 7,
+   "states": {
+    "balance": {
+     "pass": 7,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "funding": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 1,
+     "hint": 0,
+     "open": 0,
+     "untested": 2
+    },
+    "cash": {
+     "pass": 4,
+     "rounding": 0,
+     "known": 3,
+     "hint": 0,
+     "open": 0,
+     "untested": 0
+    },
+    "opening": {
+     "pass": 3,
+     "rounding": 0,
+     "known": 0,
+     "hint": 0,
+     "open": 0,
+     "untested": 4
+    }
+   }
+  }
+ ],
+ "movement": [
+  {
+   "name": "United States",
+   "companies": 4389,
+   "in_usd": 4379,
+   "before": 70109444274927.0,
+   "after": 75801546923372.0,
+   "change": 5692102648445.0,
+   "share": 0.08118881425053097,
+   "from_liabilities": 3790176760386.0,
+   "from_equity": 1091993111169.0,
+   "up": 2784,
+   "top": [
+    [
+     "JPMORGAN CHASE & CO",
+     422086000000.0
+    ],
+    [
+     "CITIGROUP INC",
+     304257000000.0
+    ],
+    [
+     "WELLS FARGO & COMPANY/MN",
+     218786000000.0
+    ]
+   ],
+   "top_share": 0.13961927149797673
+  },
+  {
+   "name": "China",
+   "companies": 219,
+   "in_usd": 110,
+   "before": 53484893736.0,
+   "after": 55149837663.0,
+   "change": 1664943927.0,
+   "share": 0.031129236887299776,
+   "from_liabilities": 2787238638.0,
+   "from_equity": -1184471425.0,
+   "up": 65,
+   "top": [
+    [
+     "SINOVAC BIOTECH LTD",
+     -3795556000.0
+    ],
+    [
+     "UP FINTECH HOLDING LTD",
+     1835218568.0
+    ],
+    [
+     "XUNLEI LTD",
+     1158022000.0
+    ]
+   ],
+   "top_share": 0.6091095786725553
+  },
+  {
+   "name": "Canada",
+   "companies": 214,
+   "in_usd": 141,
+   "before": 614927662085.0,
+   "after": 697267267735.0,
+   "change": 82339605650.0,
+   "share": 0.13390128746333482,
+   "from_liabilities": 22111302167.0,
+   "from_equity": 53144266097.0,
+   "up": 96,
+   "top": [
+    [
+     "FAIRFAX FINANCIAL HOLDINGS LTD/ CAN",
+     11010400000.0
+    ],
+    [
+     "SPROTT PHYSICAL SILVER TRUST",
+     10068987000.0
+    ],
+    [
+     "SPROTT PHYSICAL GOLD TRUST",
+     7368558000.0
+    ]
+   ],
+   "top_share": 0.291432834124494
+  },
+  {
+   "name": "Israel",
+   "companies": 103,
+   "in_usd": 96,
+   "before": 134839603337.0,
+   "after": 150630408873.0,
+   "change": 15790805536.0,
+   "share": 0.11710806873656088,
+   "from_liabilities": 7853338850.0,
+   "from_equity": 5912093447.0,
+   "up": 62,
+   "top": [
+    [
+     "ENLIGHT RENEWABLE ENERGY LTD.",
+     3083017000.0
+    ],
+    [
+     "ENLIVEX LTD.",
+     2299311000.0
+    ],
+    [
+     "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
+     2051900000.0
+    ]
+   ],
+   "top_share": 0.36898476534329305
+  },
+  {
+   "name": "Hong Kong",
+   "companies": 72,
+   "in_usd": 52,
+   "before": 15607127570.0,
+   "after": 16125046179.0,
+   "change": 517918609.0,
+   "share": 0.033184748870480334,
+   "from_liabilities": 148477201.0,
+   "from_equity": -57723061.0,
+   "up": 30,
+   "top": [
+    [
+     "HUTCHMED (CHINA) LTD",
+     478901000.0
+    ],
+    [
+     "MELCO RESORTS & ENTERTAINMENT LTD",
+     -387655000.0
+    ],
+    [
+     "CANGO INC.",
+     315205634.0
+    ]
+   ],
+   "top_share": 0.40316041548678727
+  },
+  {
+   "name": "United Kingdom",
+   "companies": 72,
+   "in_usd": 51,
+   "before": 4411517515237.0,
+   "after": 4708472269907.0,
+   "change": 296954754670.0,
+   "share": 0.06731351596006226,
+   "from_liabilities": 258204315486.0,
+   "from_equity": 27977527503.0,
+   "up": 30,
+   "top": [
+    [
+     "HSBC HOLDINGS PLC",
+     215986000000.0
+    ],
+    [
+     "PRUDENTIAL PLC",
+     30319000000.0
+    ],
+    [
+     "RIO TINTO PLC",
+     25316000000.0
+    ]
+   ],
+   "top_share": 0.7801651787496195
+  },
+  {
+   "name": "Singapore",
+   "companies": 63,
+   "in_usd": 45,
+   "before": 56726422921.0,
+   "after": 70334395161.0,
+   "change": 13607972240.0,
+   "share": 0.23988771967784978,
+   "from_liabilities": 5302306731.0,
+   "from_equity": 8300021975.0,
+   "up": 35,
+   "top": [
+    [
+     "SEA LTD",
+     6745510000.0
+    ],
+    [
+     "GRAB HOLDINGS LTD",
+     2688000000.0
+    ],
+    [
+     "BITDEER TECHNOLOGIES GROUP",
+     1246718000.0
+    ]
+   ],
+   "top_share": 0.7319037057713337
+  },
+  {
+   "name": "Cayman Islands",
+   "companies": 42,
+   "in_usd": 35,
+   "before": 19653418547.0,
+   "after": 26755725818.0,
+   "change": 7102307271.0,
+   "share": 0.3613777040373535,
+   "from_liabilities": 2349779531.0,
+   "from_equity": 3299483891.0,
+   "up": 29,
+   "top": [
+    [
+     "ACCELERANT HOLDINGS",
+     2168200000.0
+    ],
+    [
+     "CREDO TECHNOLOGY GROUP HOLDING LTD",
+     1486362000.0
+    ],
+    [
+     "BULLISH",
+     909092000.0
+    ]
+   ],
+   "top_share": 0.6207321391685582
+  },
+  {
+   "name": "Bermuda",
+   "companies": 36,
+   "in_usd": 35,
+   "before": 814744801533.0,
+   "after": 878394298749.0,
+   "change": 63649497216.0,
+   "share": 0.07812200470164272,
+   "from_liabilities": 38592248535.0,
+   "from_equity": 20996712681.0,
+   "up": 25,
+   "top": [
+    [
+     "BROOKFIELD INFRASTRUCTURE PARTNERS L.P.",
+     23560000000.0
+    ],
+    [
+     "BROOKFIELD WEALTH SOLUTIONS LTD.",
+     17228000000.0
+    ],
+    [
+     "ARCH CAPITAL GROUP LTD.",
+     8335000000.0
+    ]
+   ],
+   "top_share": 0.5966901308206342
+  },
+  {
+   "name": "Other Europe",
+   "companies": 31,
+   "in_usd": 14,
+   "before": 154546575137.0,
+   "after": 162976564006.0,
+   "change": 8429988869.0,
+   "share": 0.054546591288270975,
+   "from_liabilities": 8652176027.0,
+   "from_equity": -253391923.0,
+   "up": 8,
+   "top": [
+    [
+     "GENMAB A/S",
+     6459000000.0
+    ],
+    [
+     "AMER SPORTS, INC.",
+     1668300000.0
+    ],
+    [
+     "EQUINOR ASA",
+     586000000.0
+    ]
+   ],
+   "top_share": 0.9171501210895254
+  },
+  {
+   "name": "Switzerland",
+   "companies": 28,
+   "in_usd": 21,
+   "before": 3596929393000.0,
+   "after": 3754629397000.0,
+   "change": 157700004000.0,
+   "share": 0.043842952354555716,
+   "from_liabilities": 121634228000.0,
+   "from_equity": 18793634000.0,
+   "up": 17,
+   "top": [
+    [
+     "UBS GROUP AG",
+     52399000000.0
+    ],
+    [
+     "UBS AG",
+     49113000000.0
+    ],
+    [
+     "CHUBB LTD",
+     25779000000.0
+    ]
+   ],
+   "top_share": 0.7695116894551127
+  },
+  {
+   "name": "Greece",
+   "companies": 27,
+   "in_usd": 27,
+   "before": 33161550525.0,
+   "after": 34883059826.0,
+   "change": 1721509301.0,
+   "share": 0.05191281088326011,
+   "from_liabilities": 41039471.0,
+   "from_equity": 1505471830.0,
+   "up": 16,
+   "top": [
+    [
+     "DANAOS CORP",
+     770276000.0
+    ],
+    [
+     "GLOBAL SHIP LEASE, INC.",
+     487958000.0
+    ],
+    [
+     "STAR BULK CARRIERS CORP.",
+     -280993000.0
+    ]
+   ],
+   "top_share": 0.46643920414827433
+  },
+  {
+   "name": "Brazil",
+   "companies": 26,
+   "in_usd": 6,
+   "before": 323882012910.0,
+   "after": 396972475875.0,
+   "change": 73090462965.0,
+   "share": 0.2256700281324678,
+   "from_liabilities": 52619262069.0,
+   "from_equity": 20504570896.0,
+   "up": 5,
+   "top": [
+    [
+     "PETROBRAS - PETROLEO BRASILEIRO SA",
+     40692000000.0
+    ],
+    [
+     "NU HOLDINGS LTD.",
+     24962663000.0
+    ],
+    [
+     "VALE S.A.",
+     6373000000.0
+    ]
+   ],
+   "top_share": 0.9845600990849747
+  },
+  {
+   "name": "Ireland",
+   "companies": 26,
+   "in_usd": 20,
+   "before": 390759034000.0,
+   "after": 416542442000.0,
+   "change": 25783408000.0,
+   "share": 0.06598288396833328,
+   "from_liabilities": 9003026000.0,
+   "from_equity": 14259037000.0,
+   "up": 13,
+   "top": [
+    [
+     "JAMES HARDIE INDUSTRIES PLC",
+     8458700000.0
+    ],
+    [
+     "CRH PUBLIC LTD CO",
+     7716000000.0
+    ],
+    [
+     "EATON CORP PLC",
+     2870000000.0
+    ]
+   ],
+   "top_share": 0.6344271124540354
+  },
+  {
+   "name": "Not given",
+   "companies": 25,
+   "in_usd": 16,
+   "before": 46347376229.0,
+   "after": 45873794054.0,
+   "change": -473582175.0,
+   "share": -0.010218101077827035,
+   "from_liabilities": -237617655.0,
+   "from_equity": -2587799532.0,
+   "up": 8,
+   "top": [
+    [
+     "NXP SEMICONDUCTORS N.V.",
+     2175000000.0
+    ],
+    [
+     "QVC INC",
+     -1433000000.0
+    ],
+    [
+     "PEAKSTONE REALTY TRUST",
+     -1323408000.0
+    ]
+   ],
+   "top_share": 0.9488272399953923
+  },
+  {
+   "name": "Other Americas",
+   "companies": 21,
+   "in_usd": 16,
+   "before": 159929343672.0,
+   "after": 184813015532.0,
+   "change": 24883671860.0,
+   "share": 0.15559165872045386,
+   "from_liabilities": 19423772412.0,
+   "from_equity": 5414204448.0,
+   "up": 11,
+   "top": [
+    [
+     "MERCADOLIBRE INC",
+     17471000000.0
+    ],
+    [
+     "POPULAR, INC.",
+     2302884000.0
+    ],
+    [
+     "ARCOS DORADOS HOLDINGS INC.",
+     993190000.0
+    ]
+   ],
+   "top_share": 0.8109946371830249
+  },
+  {
+   "name": "Japan",
+   "companies": 20,
+   "in_usd": 8,
+   "before": 401096058.0,
+   "after": 1087063082.0,
+   "change": 685967024.0,
+   "share": 1.7102312783138847,
+   "from_liabilities": 201790704.0,
+   "from_equity": 434439861.0,
+   "up": 6,
+   "top": [
+    [
+     "NEXT TECHNOLOGY HOLDING INC.",
+     431215097.0
+    ],
+    [
+     "TOYO CO., LTD",
+     201634121.0
+    ],
+    [
+     "RIBBON ACQUISITION CORP.",
+     51490481.0
+    ]
+   ],
+   "top_share": 0.9743227542684949
+  },
+  {
+   "name": "Netherlands",
+   "companies": 20,
+   "in_usd": 9,
+   "before": 79266371000.0,
+   "after": 94080696000.0,
+   "change": 14814325000.0,
+   "share": 0.18689293849468647,
+   "from_liabilities": 7303009000.0,
+   "from_equity": 2352329000.0,
+   "up": 7,
+   "top": [
+    [
+     "NEBIUS GROUP N.V.",
+     8882000000.0
+    ],
+    [
+     "JBS N.V.",
+     4471113000.0
+    ],
+    [
+     "QIAGEN N.V.",
+     591610000.0
+    ]
+   ],
+   "top_share": 0.9268388279340216
+  },
+  {
+   "name": "Taiwan",
+   "companies": 18,
+   "in_usd": 13,
+   "before": 3102020145.0,
+   "after": 3155710480.0,
+   "change": 53690335.0,
+   "share": 0.01730818385771637,
+   "from_liabilities": 104608403.0,
+   "from_equity": -50918068.0,
+   "up": 9,
+   "top": [
+    [
+     "GOGORO INC.",
+     -98858000.0
+    ],
+    [
+     "HIMAX TECHNOLOGIES, INC.",
+     95499000.0
+    ],
+    [
+     "TNL MEDIAGENE",
+     -42968597.0
+    ]
+   ],
+   "top_share": 0.6899210519214134
+  },
+  {
+   "name": "France",
+   "companies": 16,
+   "in_usd": 10,
+   "before": 295705452678.0,
+   "after": 302863645813.0,
+   "change": 7158193135.0,
+   "share": 0.024207173287381718,
+   "from_liabilities": 268902168.0,
+   "from_equity": 918352091.0,
+   "up": 7,
+   "top": [
+    [
+     "TOTALENERGIES SE",
+     5568000000.0
+    ],
+    [
+     "CONSTELLIUM SE",
+     620000000.0
+    ],
+    [
+     "AMTD DIGITAL INC.",
+     452433000.0
+    ]
+   ],
+   "top_share": 0.894076105865676
+  },
+  {
+   "name": "Luxembourg",
+   "companies": 16,
+   "in_usd": 12,
+   "before": 169083240000.0,
+   "after": 184651624000.0,
+   "change": 15568384000.0,
+   "share": 0.09207526423080135,
+   "from_liabilities": 9831766000.0,
+   "from_equity": 5802229000.0,
+   "up": 9,
+   "top": [
+    [
+     "ARCELORMITTAL",
+     8318000000.0
+    ],
+    [
+     "MILLICOM INTERNATIONAL CELLULAR SA",
+     3516000000.0
+    ],
+    [
+     "ADECOAGRO S.A.",
+     2133910000.0
+    ]
+   ],
+   "top_share": 0.8489463770943456
+  },
+  {
+   "name": "Other Offshore centres",
+   "companies": 16,
+   "in_usd": 15,
+   "before": 32103381473.0,
+   "after": 31747219683.0,
+   "change": -356161790.0,
+   "share": -0.01109421418113054,
+   "from_liabilities": -89074544.0,
+   "from_equity": 139304754.0,
+   "up": 10,
+   "top": [
+    [
+     "COSTAMARE INC.",
+     -1286025000.0
+    ],
+    [
+     "COSTAMARE BULKERS HOLDINGS LTD",
+     927317000.0
+    ],
+    [
+     "BURFORD CAPITAL LTD",
+     466147000.0
+    ]
+   ],
+   "top_share": 0.652907078202368
+  },
+  {
+   "name": "Malaysia",
+   "companies": 15,
+   "in_usd": 12,
+   "before": 111934374.0,
+   "after": 148265476.0,
+   "change": 36331102.0,
+   "share": 0.3245750228611633,
+   "from_liabilities": 16023054.0,
+   "from_equity": 19930560.0,
+   "up": 7,
+   "top": [
+    [
+     "AGAPE ATP CORP",
+     21351258.0
+    ],
+    [
+     "CBL INTERNATIONAL LTD",
+     6422625.0
+    ],
+    [
+     "CCH HOLDINGS LTD",
+     5572273.0
+    ]
+   ],
+   "top_share": 0.7941326573989236
+  },
+  {
+   "name": "Germany",
+   "companies": 13,
+   "in_usd": 4,
+   "before": 281633106.0,
+   "after": 211789775.0,
+   "change": -69843331.0,
+   "share": -0.2479940373203142,
+   "from_liabilities": -5256030.0,
+   "from_equity": -64587301.0,
+   "up": 1,
+   "top": [
+    [
+     "JUMIA TECHNOLOGIES AG",
+     -58521000.0
+    ],
+    [
+     "XCHG LTD",
+     -14469278.0
+    ],
+    [
+     "ANBIO BIOTECHNOLOGY",
+     11321075.0
+    ]
+   ],
+   "top_share": 0.9116171758894782
+  },
+  {
+   "name": "South Korea",
+   "companies": 13,
+   "in_usd": 4,
+   "before": 1292101240.0,
+   "after": 1543558300.0,
+   "change": 251457060.0,
+   "share": 0.19461095788438373,
+   "from_liabilities": 31597454.0,
+   "from_equity": 73856552.0,
+   "up": 2,
+   "top": [
+    [
+     "HARVARD AVE ACQUISITION CORP",
+     146895389.0
+    ],
+    [
+     "DOUBLEDOWN INTERACTIVE CO., LTD.",
+     134377000.0
+    ],
+    [
+     "MAGNACHIP SEMICONDUCTOR CORP",
+     -27787000.0
+    ]
+   ],
+   "top_share": 0.993479880809695
+  },
+  {
+   "name": "Mexico",
+   "companies": 12,
+   "in_usd": 5,
+   "before": 42246909434.0,
+   "after": 48239174694.0,
+   "change": 5992265260.0,
+   "share": 0.14183913901113604,
+   "from_liabilities": 3435002701.0,
+   "from_equity": 2557262559.0,
+   "up": 5,
+   "top": [
+    [
+     "VISTA ENERGY, S.A.B. DE C.V.",
+     2880481000.0
+    ],
+    [
+     "CEMEX SAB DE CV",
+     1646000000.0
+    ],
+    [
+     "GRUPO AEROMEXICO, S.A.B. DE C.V.",
+     809526000.0
+    ]
+   ],
+   "top_share": 0.8904824416935108
+  },
+  {
+   "name": "Other Asia Pacific",
+   "companies": 12,
+   "in_usd": 7,
+   "before": 17585247256.0,
+   "after": 16663662270.0,
+   "change": -921584986.0,
+   "share": -0.05240671186386417,
+   "from_liabilities": 444762823.0,
+   "from_equity": -1366347809.0,
+   "up": 4,
+   "top": [
+    [
+     "INFOSYS LTD",
+     -973000000.0
+    ],
+    [
+     "SS INNOVATIONS INTERNATIONAL, INC.",
+     31841004.0
+    ],
+    [
+     "NEWGENIVF GROUP LTD",
+     29145025.0
+    ]
+   ],
+   "top_share": 0.9536044551541267
+  },
+  {
+   "name": "Argentina",
+   "companies": 11,
+   "in_usd": 2,
+   "before": 35736000000.0,
+   "after": 36033000000.0,
+   "change": 297000000.0,
+   "share": 0.008310946944257892,
+   "from_liabilities": 813000000.0,
+   "from_equity": -516000000.0,
+   "up": 2,
+   "top": [
+    [
+     "PAMPA ENERGY INC.",
+     249000000.0
+    ],
+    [
+     "YPF SOCIEDAD ANONIMA",
+     48000000.0
+    ]
+   ],
+   "top_share": 1.0
+  },
+  {
+   "name": "Australia",
+   "companies": 8,
+   "in_usd": 8,
+   "before": 64997650281.0,
+   "after": 70621157735.0,
+   "change": 5623507454.0,
+   "share": 0.08651862689940737,
+   "from_liabilities": 2260689052.0,
+   "from_equity": 3362818402.0,
+   "up": 7,
+   "top": [
+    [
+     "WOODSIDE ENERGY GROUP LTD",
+     5237000000.0
+    ],
+    [
+     "TELIX PHARMACEUTICALS LTD",
+     223607000.0
+    ],
+    [
+     "CORONADO GLOBAL RESOURCES INC.",
+     107803000.0
+    ]
+   ],
+   "top_share": 0.984973623580848
+  },
+  {
+   "name": "Belgium",
+   "companies": 8,
+   "in_usd": 5,
+   "before": 218468149000.0,
+   "after": 237938100000.0,
+   "change": 19469951000.0,
+   "share": 0.08912031840394272,
+   "from_liabilities": 716497000.0,
+   "from_equity": 2081926000.0,
+   "up": 4,
+   "top": [
+    [
+     "ANHEUSER-BUSCH INBEV SA/NV",
+     12171000000.0
+    ],
+    [
+     "CMB.TECH NV",
+     4500528000.0
+    ],
+    [
+     "ARGENX SE",
+     2480176000.0
+    ]
+   ],
+   "top_share": 0.9827079821576633
+  },
+  {
+   "name": "Chile",
+   "companies": 8,
+   "in_usd": 4,
+   "before": 57673332000.0,
+   "after": 66354273000.0,
+   "change": 8680941000.0,
+   "share": 0.1505191515551763,
+   "from_liabilities": 4035288000.0,
+   "from_equity": 4645653000.0,
+   "up": 4,
+   "top": [
+    [
+     "ARAUCO & CONSTITUTION PULP INC",
+     3145451000.0
+    ],
+    [
+     "CHEMICAL & MINING CO OF CHILE INC",
+     3009391000.0
+    ],
+    [
+     "LATAM AIRLINES GROUP S.A.",
+     2387526000.0
+    ]
+   ],
+   "top_share": 0.9840370992038766
+  },
+  {
+   "name": "Sweden",
+   "companies": 8,
+   "in_usd": 6,
+   "before": 5212207981.0,
+   "after": 4960314616.0,
+   "change": -251893365.0,
+   "share": -0.04832757363447965,
+   "from_liabilities": 1777813269.0,
+   "from_equity": -2022663169.0,
+   "up": 1,
+   "top": [
+    [
+     "POLESTAR AUTOMOTIVE HOLDING UK PLC",
+     -124535000.0
+    ],
+    [
+     "NIP GROUP INC.",
+     -110188982.0
+    ],
+    [
+     "OATLY GROUP AB",
+     -16783000.0
+    ]
+   ],
+   "top_share": 0.9353131472575456
+  },
+  {
+   "name": "United Arab Emirates",
+   "companies": 8,
+   "in_usd": 8,
+   "before": 11238529569.0,
+   "after": 12390625186.0,
+   "change": 1152095617.0,
+   "share": 0.102513020936289,
+   "from_liabilities": 28322205.0,
+   "from_equity": 31773411.0,
+   "up": 4,
+   "top": [
+    [
+     "VEON LTD.",
+     1179000000.0
+    ],
+    [
+     "YALLA GROUP LTD",
+     94589231.0
+    ],
+    [
+     "KYIVSTAR GROUP LTD.",
+     -87000000.0
+    ]
+   ],
+   "top_share": 0.963210882220955
+  },
+  {
+   "name": "Other Middle East and Africa",
+   "companies": 5,
+   "in_usd": 4,
+   "before": 12233735919.0,
+   "after": 17384847845.0,
+   "change": 5151111926.0,
+   "share": 0.42105796300538895,
+   "from_liabilities": 1784887939.0,
+   "from_equity": 3366223987.0,
+   "up": 4,
+   "top": [
+    [
+     "GOLD FIELDS LTD",
+     5082300000.0
+    ],
+    [
+     "INTERNATIONAL GENERAL INSURANCE HOLDINGS LTD.",
+     63251000.0
+    ],
+    [
+     "LEATT CORP",
+     5557011.0
+    ]
+   ],
+   "top_share": 0.9999992399699218
+  }
+ ],
+ "known_lines": {
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 1318,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations": 646,
+  "TemporaryEquityCarryingAmountAttributableToParent": 288,
+  "RedeemableNoncontrollingInterestEquityCarryingAmount": 185,
+  "EffectOfExchangeRateChangesOnCashAndCashEquivalents": 172,
+  "TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests": 43,
+  "RedeemableNoncontrollingInterestEquityCommonCarryingAmount": 13,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations": 10,
+  "RedeemableNoncontrollingInterestEquityPreferredCarryingAmount": 10,
+  "TemporaryEquityValueExcludingAdditionalPaidInCapital": 10,
+  "CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations": 9,
+  "RedeemableNoncontrollingInterestEquityCarryingAmount + TemporaryEquityCarryingAmountAttributableToParent": 9,
+  "MinorityInterest": 7,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents + NetCashProvidedByUsedInDiscontinuedOperations": 6,
+  "NetCashProvidedByUsedInDiscontinuedOperations": 6,
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseExcludingExchangeRateEffectDisposalGroupIncludingDiscontinuedOperations": 4,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations + NetCashProvidedByUsedInDiscontinuedOperations": 4,
+  "RedeemableNoncontrollingInterestEquityCommonCarryingAmount + RedeemableNoncontrollingInterestEquityPreferredCarryingAmount": 4,
+  "CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations + EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations": 3,
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffectDisposalGroupIncludingDiscontinuedOperations": 2,
+  "CashProvidedByUsedInInvestingActivitiesDiscontinuedOperations": 2,
+  "CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations + EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 2,
+  "CommitmentsAndContingencies": 2,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents + EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations": 2,
+  "PreferredStockValueOutstanding": 2,
+  "RedeemableNoncontrollingInterestEquityCarryingAmount + TemporaryEquityValueExcludingAdditionalPaidInCapital": 2,
+  "RedeemableNoncontrollingInterestEquityOtherCarryingAmount": 2,
+  "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffectDisposalGroupIncludingDiscontinuedOperations + EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 1,
+  "CashProvidedByUsedInFinancingActivitiesDiscontinuedOperations + NetCashProvidedByUsedInDiscontinuedOperations": 1,
+  "EffectOfExchangeRateChangesAndOtherChangesOnCashAndCashEquivalents": 1,
+  "EffectOfExchangeRateOnCashAndCashEquivalentsOne": 1,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalent": 1,
+  "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations + NetCashProvidedByUsedInDiscontinuedOperations": 1,
+  "MinorityInterest + RedeemableNoncontrollingInterestEquityCarryingAmount": 1,
+  "MinorityInterest + TemporaryEquityCarryingAmountAttributableToParent": 1,
+  "RedeemableNoncontrollingInterestEquityOtherCarryingAmount + RedeemableNoncontrollingInterestEquityPreferredCarryingAmount": 1,
+  "RedeemableNoncontrollingInterestEquityPerformanceSharesCarryingAmount": 1,
+  "TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterestsNetOfDividends": 1,
+  "TemporaryEquityRedeemableStockHeldByEmployeeStockOwnershipPlanESOP": 1
+ }
+}
