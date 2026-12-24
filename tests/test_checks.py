@@ -1,6 +1,7 @@
 import re
 
 import pytest
+
 from observatory import checks, places, words
 from observatory.checks import HINT, KNOWN, OPEN, PASS, ROUNDING, UNTESTED
 

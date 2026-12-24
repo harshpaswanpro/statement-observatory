@@ -1,6 +1,7 @@
 import zipfile
 
 import pytest
+
 from observatory import checks, source
 
 SUB = "adsh\tcik\tname\tsic\tcountryba\tcityba\tform\tperiod\tfiled"

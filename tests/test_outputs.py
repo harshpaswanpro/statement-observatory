@@ -5,6 +5,7 @@ from pathlib import Path
 
 import openpyxl
 import pytest
+
 from observatory import __main__ as app
 from observatory import reports, site, study
 from observatory.checks import CHECKS, HINT, KNOWN, OPEN, STATES, UNTESTED
