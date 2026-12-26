@@ -1,5 +1,7 @@
 # Statement Observatory
 
+> **Do company accounts agree with themselves?** Mostly. Of over 23,000 results, only 326 need a person.
+
 Reconciles the published accounts of 6,664 companies by country, explains most of the gaps, and lists the few that need a person.
 
 **[Step into the observatory](https://harshpaswanpro.github.io/statement-observatory/)**: every country is a planet in a brass orrery, and its ring shows whose figures agree. Then put real accounts on the balance scale and find the missing line yourself.
@@ -91,3 +93,5 @@ With Docker: `docker build -t observatory . && docker run --rm observatory`
 [Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets), U.S. Securities and Exchange Commission. See [data/README.md](data/README.md).
 
 The code is under the MIT licence.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
